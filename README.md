@@ -14,11 +14,11 @@ x install aptui
 
 ## Code insight
 
-Total: **19,320** lines of code across **72** files in the top 5 languages.
+Total: **19,346** lines of code across **72** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 19,305 | 502 | 2,005 | 63 |
+| Go | 19,331 | 502 | 2,007 | 63 |
 | Sh | 15 | 2 | 4 | 2 |
 | Markdown | 0 | 753 | 292 | 7 |
 
@@ -30,27 +30,27 @@ Total: **19,320** lines of code across **72** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.0.0` (2026-11-25)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-08
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 450 · **Forks**: 12 · **Open issues**: 51 · **Contributors**: 2
+- **Stars**: 450 · **Forks**: 13 · **Open issues**: 52 · **Contributors**: 3
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 89 · **Open PRs**: 0 · **Closed issues**: 51 · **Open issues**: 0 · **Commits**: 183
+- **Releases**: 14 · **Merged PRs**: 91 · **Open PRs**: 1 · **Closed issues**: 52 · **Open issues**: 0 · **Commits**: 187
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 13 | 0 | 1 | 0 | 0 |
-| last60d | 2026-10-07 | 1 | 16 | 0 | 1 | 0 | 0 |
-| 90d | 2026-09-07 | 2 | 20 | 0 | 2 | 0 | 0 |
-| last180d | 2026-06-09 | 2 | 24 | 0 | 2 | 0 | 0 |
-| 360d | 2025-12-11 | 14 | 89 | 0 | 51 | 0 | 0 |
-| last720d | 2024-12-16 | 14 | 89 | 0 | 51 | 0 | 183 |
+| 30d | 2026-11-08 | 1 | 15 | 1 | 2 | 0 | 14 |
+| last60d | 2026-10-09 | 1 | 18 | 1 | 2 | 0 | 18 |
+| 90d | 2026-09-09 | 2 | 22 | 1 | 3 | 0 | 27 |
+| last180d | 2026-06-11 | 2 | 26 | 1 | 3 | 0 | 29 |
+| 360d | 2025-12-13 | 14 | 91 | 1 | 52 | 0 | 175 |
+| last720d | 2024-12-18 | 14 | 91 | 1 | 52 | 0 | 187 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for aptui lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:02:08Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:20:43Z._
