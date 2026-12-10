@@ -45,12 +45,12 @@ Total: **19,346** lines of code across **72** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 15 | 1 | 2 | 0 | 14 |
-| last60d | 2026-10-10 | 1 | 18 | 1 | 2 | 0 | 18 |
-| 90d | 2026-09-10 | 2 | 22 | 1 | 3 | 0 | 27 |
-| last180d | 2026-06-12 | 2 | 26 | 1 | 3 | 0 | 29 |
-| 360d | 2025-12-14 | 14 | 91 | 1 | 52 | 0 | 175 |
-| last720d | 2024-12-19 | 14 | 91 | 1 | 52 | 0 | 187 |
+| 30d | 2026-11-10 | 1 | 15 | 1 | 2 | 0 | 14 |
+| last60d | 2026-10-11 | 1 | 18 | 1 | 2 | 0 | 18 |
+| 90d | 2026-09-11 | 2 | 22 | 1 | 3 | 0 | 27 |
+| last180d | 2026-06-13 | 2 | 26 | 1 | 3 | 0 | 29 |
+| 360d | 2025-12-15 | 14 | 91 | 1 | 52 | 0 | 175 |
+| last720d | 2024-12-20 | 14 | 91 | 1 | 52 | 0 | 187 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for aptui lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:46:10Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:39:08Z._
