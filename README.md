@@ -30,27 +30,27 @@ Total: **19,346** lines of code across **72** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.0.0` (2026-11-25)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-14
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 450 · **Forks**: 13 · **Open issues**: 52 · **Contributors**: 3
+- **Stars**: 451 · **Forks**: 13 · **Open issues**: 52 · **Contributors**: 3
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 91 · **Open PRs**: 1 · **Closed issues**: 52 · **Open issues**: 0 · **Commits**: 187
+- **Releases**: 14 · **Merged PRs**: 92 · **Open PRs**: 0 · **Closed issues**: 52 · **Open issues**: 0 · **Commits**: 188
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 15 | 1 | 2 | 0 | 11 |
-| last60d | 2026-10-14 | 1 | 16 | 1 | 2 | 0 | 16 |
-| 90d | 2026-09-14 | 2 | 20 | 1 | 3 | 0 | 20 |
-| last180d | 2026-06-16 | 2 | 26 | 1 | 3 | 0 | 29 |
-| 360d | 2025-12-18 | 14 | 91 | 1 | 52 | 0 | 175 |
-| last720d | 2024-12-23 | 14 | 91 | 1 | 52 | 0 | 187 |
+| 30d | 2026-11-14 | 1 | 16 | 0 | 2 | 0 | 12 |
+| last60d | 2026-10-15 | 1 | 17 | 0 | 2 | 0 | 17 |
+| 90d | 2026-09-15 | 1 | 21 | 0 | 3 | 0 | 21 |
+| last180d | 2026-06-17 | 2 | 27 | 0 | 3 | 0 | 30 |
+| 360d | 2025-12-19 | 14 | 92 | 0 | 52 | 0 | 176 |
+| last720d | 2024-12-24 | 14 | 92 | 0 | 52 | 0 | 188 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for aptui lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:53:08Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:00:44Z._
