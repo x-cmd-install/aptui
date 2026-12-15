@@ -39,18 +39,18 @@ Total: **19,346** lines of code across **72** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 92 · **Open PRs**: 0 · **Closed issues**: 52 · **Open issues**: 0 · **Commits**: 188
+- **Releases**: 14 · **Merged PRs**: 93 · **Open PRs**: 0 · **Closed issues**: 52 · **Open issues**: 0 · **Commits**: 189
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 16 | 0 | 2 | 0 | 12 |
-| last60d | 2026-10-15 | 1 | 17 | 0 | 2 | 0 | 17 |
-| 90d | 2026-09-15 | 1 | 21 | 0 | 3 | 0 | 21 |
-| last180d | 2026-06-17 | 2 | 27 | 0 | 3 | 0 | 30 |
-| 360d | 2025-12-19 | 14 | 92 | 0 | 52 | 0 | 176 |
-| last720d | 2024-12-24 | 14 | 92 | 0 | 52 | 0 | 188 |
+| 30d | 2026-11-15 | 1 | 17 | 0 | 2 | 0 | 13 |
+| last60d | 2026-10-16 | 1 | 18 | 0 | 2 | 0 | 18 |
+| 90d | 2026-09-16 | 1 | 22 | 0 | 3 | 0 | 22 |
+| last180d | 2026-06-18 | 2 | 28 | 0 | 3 | 0 | 31 |
+| 360d | 2025-12-20 | 14 | 93 | 0 | 52 | 0 | 177 |
+| last720d | 2024-12-25 | 14 | 93 | 0 | 52 | 0 | 189 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for aptui lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:00:44Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:53:33Z._
