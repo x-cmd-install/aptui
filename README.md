@@ -35,7 +35,7 @@ Total: **19,346** lines of code across **72** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 452 · **Forks**: 13 · **Open issues**: 52 · **Contributors**: 3
+- **Stars**: 453 · **Forks**: 13 · **Open issues**: 52 · **Contributors**: 3
 
 ## Totals (cumulative)
 
@@ -45,12 +45,12 @@ Total: **19,346** lines of code across **72** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 11 | 0 | 1 | 0 | 9 |
-| last60d | 2026-10-25 | 1 | 20 | 0 | 2 | 0 | 18 |
-| 90d | 2026-09-25 | 1 | 24 | 0 | 3 | 0 | 24 |
-| last180d | 2026-06-27 | 2 | 30 | 0 | 3 | 0 | 32 |
-| 360d | 2025-12-29 | 14 | 95 | 0 | 52 | 0 | 179 |
-| last720d | 2025-01-03 | 14 | 95 | 0 | 52 | 0 | 191 |
+| 30d | 2026-11-25 | 1 | 10 | 0 | 1 | 0 | 9 |
+| last60d | 2026-10-26 | 1 | 20 | 0 | 2 | 0 | 18 |
+| 90d | 2026-09-26 | 1 | 24 | 0 | 2 | 0 | 24 |
+| last180d | 2026-06-28 | 2 | 30 | 0 | 3 | 0 | 32 |
+| 360d | 2025-12-30 | 14 | 95 | 0 | 52 | 0 | 179 |
+| last720d | 2025-01-04 | 14 | 95 | 0 | 52 | 0 | 191 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for aptui lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:22:32Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:25:13Z._
